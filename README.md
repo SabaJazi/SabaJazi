@@ -12,7 +12,7 @@ I build computer vision, 3D imaging, and machine learning pipelines that bridge 
 ### 🔬 Core Focus Areas
 - **Computer Vision & 3D Imaging:** Stereo-vision disparity estimation, multi-camera optics calibration, 3D point cloud analysis, 6D pose estimation, and semantic segmentation.
 - **Medical & Multispectral Imaging:** 3D respiratory tumor tracking (Kalman filtering/state estimation) and multispectral image analysis pipelines.
-- **Machine Learning & NLP:** Deep neural architectures (CNNs, U-Net, Transformers/BERT), unsupervised clustering (K-means, DBSCAN), and anomaly detection.
+- **Machine Learning & NLP:** Deep neural architectures (CNNs, U-Net, BiLSTM, Transformers/BERT), unsupervised clustering (K-means, DBSCAN), and anomaly detection.
 - **Biologically Inspired AI:** Computational modeling of spontaneous neural activity and Independent Component Analysis (ICA) for binocular depth perception.
 
 ---
@@ -23,20 +23,20 @@ I build computer vision, 3D imaging, and machine learning pipelines that bridge 
 | :--- | :--- |
 | **Languages** | Python, C/C++, CUDA, SQL (MS SQL, MySQL), PL/SQL, MATLAB |
 | **CV & 3D Processing** | OpenCV, 3D Point Clouds, Stereo Vision, Disparity Mapping, Camera Calibration |
-| **ML & Deep Learning** | PyTorch, TensorFlow, Scikit-learn, Hugging Face Transformers, U-Net, ICA |
+| **ML & Deep Learning** | PyTorch, TensorFlow/Keras, Scikit-learn, Hugging Face Transformers, U-Net, BiLSTM, ICA |
 | **Data Science** | NumPy, Pandas, SciPy, Statistical Modeling, Feature Engineering, EDA |
 | **Cloud & DevOps** | Git, GitHub, GitLab, Docker, Linux, AWS, Microsoft Azure, GCP, Unity (3D/VR) |
 
 ---
 
 ### 📌 Featured Work
-- **[Lung Tumor Tracking (LTT)](#)** - Markerless 3D tumor motion-tracking framework using Kalman filtering and state estimation across synthetic respiratory lung imaging.
-- **[Innate Binocular Vision](#)** - Biologically plausible binocular vision model using Independent Component Analysis (ICA) to derive receptive fields and reconstruct depth.
-<!--- **[6D Pose Agnostic Detection](#)** - End-to-end PyTorch and OpenCV pipeline for automated dataset curation and 6D pose estimation of tiny symmetric objects.-->
-<!---- **[Attention U-Net Lane Detection](#)** - Dual spatial-attention U-Net architectures in TensorFlow for autonomous lane segmentation under severe lighting variations.-->
-- **[BERT Polarity Analysis](#)** - Fine-tuned BERT models evaluating emotional and stylistic polarity of emojis/emoticons in social media text (*IEEE CSCI, 2024*).
-<!----- **[Context-Aware Recommendation Engine](#)** — Adaptive web personalization system using unsupervised keystroke and clickstream behavioral clustering (*Multimedia Tools & Applications, 2021*).-->
-- **[twitter_author_gender](#)** - A natural language processing (NLP) and machine learning pipeline for author profiling, i.e. predicting author gender attributes from noisy, short-form social media posts using lexical, stylistic, and statistical text representations.
+- **[3D Lung Tumor Tracking (LTT)](https://github.com/SabaJazi/LTT)** — Markerless 3D tumor motion-tracking framework using Kalman filtering and state estimation across synthetic respiratory lung imaging.
+- **[Innate Binocular Vision](https://github.com/SabaJazi/innate-binocular-vision)** — Biologically plausible binocular vision model using Independent Component Analysis (ICA) to derive receptive fields and reconstruct depth.
+- **[Emotion-Aware Chatbot (EA-Chatbot)](https://github.com/SabaJazi/EA-chatbot)** — Conversational AI assistant powered by a hybrid BiLSTM + Conv1D deep learning classifier in TensorFlow/Keras with a Tkinter desktop GUI.
+- **[Multi-Phase Information Retrieval Engine](https://github.com/SabaJazi/IR-Engine)** — End-to-end search and document ranking engine featuring inverted indexing, TF-IDF vector space scoring, and semantic query processing.
+- **[Twitter Author Gender Classification](https://github.com/SabaJazi/twitter_author_gender)** — NLP and machine learning pipeline for author demographic profiling and gender classification from short-form social media text.
+- **[Neurosense Mobile App](https://github.com/SabaJazi/Neurosense)** — Android mobile application performing on-board PCA and Independent Component Analysis (ICA) on smartphone camera and audio signals to visualize sensory receptive fields.
+
 ---
 
 ### 🏆 Background & Credentials
