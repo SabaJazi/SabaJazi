@@ -40,7 +40,7 @@ I build computer vision, 3D imaging, and machine learning pipelines that bridge 
 ---
 
 ### 🏆 Background & Credentials
-- **MS in Computer Science & Engineering** — University of North Texas | **BS in Computer Science & IT Engineering** — Isfahan University
+- **MS in Computer Science & Engineering** — University of North Texas
 - **Former Image Analysis & Image Processing Intern** — Spectral-AI *(2021, 2023)*
 - **NSF-REU AI/CS Program Co-Coordinator & Lead Capstone Mentor** — University of North Texas
 - **Certifications:** Microsoft Certified: Azure AI Fundamentals | CITI Responsible Conduct of Research
