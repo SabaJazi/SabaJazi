@@ -36,7 +36,7 @@ I build computer vision, 3D imaging, and machine learning pipelines that bridge 
 <!---- **[Attention U-Net Lane Detection](#)** - Dual spatial-attention U-Net architectures in TensorFlow for autonomous lane segmentation under severe lighting variations.-->
 - **[BERT Polarity Analysis](#)** - Fine-tuned BERT models evaluating emotional and stylistic polarity of emojis/emoticons in social media text (*IEEE CSCI, 2024*).
 <!----- **[Context-Aware Recommendation Engine](#)** — Adaptive web personalization system using unsupervised keystroke and clickstream behavioral clustering (*Multimedia Tools & Applications, 2021*).-->
-- **[twitter_author_gender]** - A natural language processing (NLP) and machine learning pipeline for author profiling, i.e. predicting author gender attributes from noisy, short-form social media posts using lexical, stylistic, and statistical text representations.
+- **[twitter_author_gender](#)** - A natural language processing (NLP) and machine learning pipeline for author profiling, i.e. predicting author gender attributes from noisy, short-form social media posts using lexical, stylistic, and statistical text representations.
 ---
 
 ### 🏆 Background & Credentials
