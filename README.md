@@ -1,4 +1,4 @@
-# Hi, I'm Saba Y. Jazi 👋
+# Hi, I'm Saba Jazi 👋
 
 **AI Engineer & Computer Science Researcher | Computer Vision · 3D Imaging · Machine Learning · Data Science**
 
