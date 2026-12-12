@@ -6,7 +6,6 @@ I build computer vision, 3D imaging, and machine learning pipelines that bridge 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sabayousefianjazi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sabayousefianjazi)
 [![Email](https://img.shields.io/badge/Email-saba.yousefian72%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:saba.yousefian72@gmail.com)
-[![Location](https://img.shields.io/badge/Location-Denton%2C%20TX%20(Open%20to%20Relocation)-2EA44F?style=flat)]()
 
 ---
 
