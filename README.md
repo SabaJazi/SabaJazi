@@ -32,10 +32,10 @@ I build computer vision, 3D imaging, and machine learning pipelines that bridge 
 ### 📌 Featured Work
 - **[Lung Tumor Tracking (LTT)](#)** — Markerless 3D tumor motion-tracking framework using Kalman filtering and state estimation across synthetic respiratory lung imaging.
 - **[Innate Binocular Vision](#)** — Biologically plausible binocular vision model using Independent Component Analysis (ICA) to derive receptive fields and reconstruct depth.
-- **[6D Pose Agnostic Detection](#)** — End-to-end PyTorch and OpenCV pipeline for automated dataset curation and 6D pose estimation of tiny symmetric objects.
-- **[Attention U-Net Lane Detection](#)** — Dual spatial-attention U-Net architectures in TensorFlow for autonomous lane segmentation under severe lighting variations.
+<!--- **[6D Pose Agnostic Detection](#)** — End-to-end PyTorch and OpenCV pipeline for automated dataset curation and 6D pose estimation of tiny symmetric objects.-->
+<!---- **[Attention U-Net Lane Detection](#)** — Dual spatial-attention U-Net architectures in TensorFlow for autonomous lane segmentation under severe lighting variations.-->
 - **[BERT Polarity Analysis](#)** — Fine-tuned BERT models evaluating emotional and stylistic polarity of emojis/emoticons in social media text (*IEEE CSCI, 2024*).
-- **[Context-Aware Recommendation Engine](#)** — Adaptive web personalization system using unsupervised keystroke and clickstream behavioral clustering (*Multimedia Tools & Applications, 2021*).
+<!----- **[Context-Aware Recommendation Engine](#)** — Adaptive web personalization system using unsupervised keystroke and clickstream behavioral clustering (*Multimedia Tools & Applications, 2021*).-->
 
 ---
 
