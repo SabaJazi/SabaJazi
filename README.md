@@ -5,13 +5,11 @@
 I build computer vision, 3D imaging, and machine learning pipelines that bridge applied research and production engineering. My work spans stereo vision, 3D point cloud processing, medical imaging, semantic segmentation, NLP, and biologically inspired neural modeling—backed by industry R&D experience at **Spectral-AI (NASDAQ: MDAI)** and research leadership at the **University of North Texas**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sabayousefianjazi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sabayousefianjazi)
-[![Email](https://img.shields.io/badge/Email-saba.yousefian72%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:saba.yousefian72@gmail.com)
 
 ---
 
 ### 🔬 Core Focus Areas
 - **Computer Vision & 3D Imaging:** Stereo-vision disparity estimation, multi-camera optics calibration, 3D point cloud analysis, 6D pose estimation, and semantic segmentation.
-- **Medical & Multispectral Imaging:** 3D respiratory tumor tracking (Kalman filtering/state estimation) and multispectral image analysis pipelines.
 - **Machine Learning & NLP:** Deep neural architectures (CNNs, U-Net, BiLSTM, Transformers/BERT), unsupervised clustering (K-means, DBSCAN), and anomaly detection.
 - **Biologically Inspired AI:** Computational modeling of spontaneous neural activity and Independent Component Analysis (ICA) for binocular depth perception.
 
@@ -25,7 +23,7 @@ I build computer vision, 3D imaging, and machine learning pipelines that bridge 
 | **CV & 3D Processing** | OpenCV, 3D Point Clouds, Stereo Vision, Disparity Mapping, Camera Calibration |
 | **ML & Deep Learning** | PyTorch, TensorFlow/Keras, Scikit-learn, Hugging Face Transformers, U-Net, BiLSTM, ICA |
 | **Data Science** | NumPy, Pandas, SciPy, Statistical Modeling, Feature Engineering, EDA |
-| **Cloud & DevOps** | Git, GitHub, GitLab, Docker, Linux, AWS, Microsoft Azure, GCP, Unity (3D/VR) |
+| **Cloud & DevOps** | Git, GitHub, GitLab, Linux, AWS, Microsoft Azure, GCP |
 
 ---
 
